@@ -168,6 +168,27 @@ nav a:focus-visible {
     border-color: rgba(124, 58, 237, 0.25);
 }
 
+.step {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 20px;
+    align-items: start;
+    text-align: left;
+}
+
+.step-number {
+    width: 64px;
+    height: 64px;
+    display: grid;
+    place-items: center;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #8b5cf6 0%, #7c3aed 100%);
+    color: #fff;
+    font-weight: 800;
+    font-size: 1.2rem;
+    box-shadow: 0 16px 30px rgba(124, 58, 237, 0.18);
+}
+
 .card h3,
 .step h3 {
     margin-bottom: 14px;
@@ -178,10 +199,6 @@ nav a:focus-visible {
 footer p,
 section p {
     color: #cbd5e1;
-}
-
-.step {
-    text-align: center;
 }
 
 footer {
@@ -274,20 +291,50 @@ footer {
     <h2 class="section-title">Como Funciona</h2>
     <div class="cards">
         <div class="step">
-            <h3>1. Criar conta</h3>
-            <p>Cadastre-se e acesse todos os recursos do AprovaIA.</p>
+            <span class="step-number">1</span>
+            <div>
+                <h3>Criar conta</h3>
+                <p>Cadastre-se e acesse todos os recursos do AprovaIA.</p>
+            </div>
         </div>
         <div class="step">
-            <h3>2. Definir meta de nota</h3>
-            <p>Informe sua pontuação alvo para um plano alinhado ao seu objetivo.</p>
+            <span class="step-number">2</span>
+            <div>
+                <h3>Definir meta de nota</h3>
+                <p>Informe sua pontuação alvo para um plano alinhado ao seu objetivo.</p>
+            </div>
         </div>
         <div class="step">
-            <h3>3. Receber plano personalizado</h3>
-            <p>Tenha um cronograma feito sob medida para sua preparação.</p>
+            <span class="step-number">3</span>
+            <div>
+                <h3>Receber plano personalizado</h3>
+                <p>Tenha um cronograma feito sob medida para sua preparação.</p>
+            </div>
         </div>
         <div class="step">
-            <h3>4. Acompanhar evolução</h3>
-            <p>Monitore seu desempenho e ajuste seus estudos continuamente.</p>
+            <span class="step-number">4</span>
+            <div>
+                <h3>Acompanhar evolução</h3>
+                <p>Monitore seu desempenho e ajuste seus estudos continuamente.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="depoimentos">
+    <h2 class="section-title">Depoimentos dos alunos</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>"Saí de 620 para 820 pontos no ENEM."</h3>
+            <p>Com o cronograma inteligente do AprovaIA, consegui organizar meus estudos e evoluir rapidamente.</p>
+        </div>
+        <div class="card">
+            <h3>"Minha redação passou de 700 para 960."</h3>
+            <p>A correção de redação me ajudou a melhorar a estrutura, o conteúdo e a argumentação.</p>
+        </div>
+        <div class="card">
+            <h3>"Os simulados fizeram toda a diferença."</h3>
+            <p>O feedback rápido e a simulação do formato do ENEM me deixaram mais preparado para o grande dia.</p>
         </div>
     </div>
 </section>
