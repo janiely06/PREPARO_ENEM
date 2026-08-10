@@ -147,8 +147,9 @@ nav a:focus-visible {
 
 .cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 24px;
+    align-items: stretch;
 }
 
 .card,
@@ -157,6 +158,14 @@ nav a:focus-visible {
     padding: 28px;
     border-radius: 24px;
     border: 1px solid var(--border);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover,
+.step:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.28);
+    border-color: rgba(124, 58, 237, 0.25);
 }
 
 .card h3,
@@ -239,16 +248,24 @@ footer {
     <h2 class="section-title">Recursos</h2>
     <div class="cards">
         <div class="card">
-            <h3>Simulados</h3>
-            <p>Questões atualizadas e feedback rápido.</p>
+            <h3>📚 Cronograma Inteligente</h3>
+            <p>Receba um plano de estudos personalizado que se adapta ao seu ritmo.</p>
         </div>
         <div class="card">
-            <h3>Redação</h3>
-            <p>Dicas e correções para sua escrita.</p>
+            <h3>📝 Correção de Redação</h3>
+            <p>Feedback detalhado para você escrever com mais clareza e nota.</p>
         </div>
         <div class="card">
-            <h3>Plano de Estudos</h3>
-            <p>Rotina personalizada para manter sua preparação.</p>
+            <h3>🎯 Simulados Estratégicos</h3>
+            <p>Questões alinhadas ao ENEM para treinar o estilo do exame.</p>
+        </div>
+        <div class="card">
+            <h3>📊 Relatórios</h3>
+            <p>Acompanhe seu desempenho e identifique os temas mais fracos.</p>
+        </div>
+        <div class="card">
+            <h3>🤖 Tutor IA</h3>
+            <p>Tire dúvidas e receba orientações rápidas em qualquer momento.</p>
         </div>
     </div>
 </section>
