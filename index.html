@@ -18,6 +18,7 @@
     --border: rgba(255, 255, 255, 0.08);
 }
 
+/* Base */
 html {
     scroll-behavior: smooth;
     font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -49,6 +50,7 @@ a {
     transition: all 0.25s ease;
 }
 
+/* Header */
 header {
     position: fixed;
     inset: 0 auto auto 0;
@@ -105,6 +107,7 @@ nav a:focus-visible {
     transform: translateY(-1px);
 }
 
+/* Hero */
 .hero {
     min-height: calc(100vh - 88px);
     display: flex;
@@ -134,8 +137,10 @@ nav a:focus-visible {
     margin-right: auto;
 }
 
+/* Sections */
 .section {
     padding: 100px 8%;
+    scroll-margin-top: 120px;
 }
 
 .section-title {
@@ -145,6 +150,7 @@ nav a:focus-visible {
     color: var(--primary);
 }
 
+/* Cards */
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -197,14 +203,8 @@ nav a:focus-visible {
 .card p,
 .step p,
 footer p,
-section p {
-    color: #cbd5e1;
-}
-
-.formulario {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
+    section p,
+    .section-copy {
     max-width: 540px;
     margin: 32px auto 0;
 }
@@ -233,11 +233,17 @@ section p {
     padding: 16px 0;
 }
 
+/* Footer */
 footer {
     background: var(--surface);
     text-align: center;
     color: #9ca3af;
-    padding: 32px 8%;
+    padding: 40px 8%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
 }
 
 .form-feedback {
@@ -371,6 +377,7 @@ footer {
     <button class="btn">Começar Agora</button>
 </header>
 
+<main>
 <section class="hero" id="inicio">
     <div class="hero-content">
         <h1>Estude com foco e confiança para o ENEM</h1>
@@ -459,7 +466,7 @@ footer {
 
 <section class="section" id="contato">
     <h2 class="section-title">Contato</h2>
-    <p style="text-align:center; max-width:700px; margin:0 auto; color:#d1d5db;">Fale com a equipe AprovaIA para tirar dúvidas ou começar seu plano de estudos.</p>
+    <p class="section-copy">Fale com a equipe AprovaIA para tirar dúvidas ou começar seu plano de estudos.</p>
     <form class="formulario" id="cadastro">
         <input type="text" placeholder="Seu nome" required>
         <input type="email" placeholder="Seu e-mail" required>
@@ -472,6 +479,7 @@ footer {
 <footer>
     <p>© 2026 AprovaIA. Preparação completa para o ENEM.</p>
 </footer>
+</main>
 <script>
 const form = document.getElementById('cadastro');
 const feedback = document.getElementById('form-feedback');
