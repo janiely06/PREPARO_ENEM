@@ -201,11 +201,55 @@ section p {
     color: #cbd5e1;
 }
 
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 540px;
+    margin: 32px auto 0;
+}
+
+.formulario input {
+    background: #0f172a;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #e5e7eb;
+    padding: 16px 18px;
+    border-radius: 14px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.formulario input::placeholder {
+    color: #6b7280;
+}
+
+.formulario input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.12);
+}
+
+.formulario button {
+    width: 100%;
+    padding: 16px 0;
+}
+
 footer {
     background: var(--surface);
     text-align: center;
     color: #9ca3af;
     padding: 32px 8%;
+}
+
+.form-feedback {
+    margin-top: 12px;
+    color: #a7f3d0;
+    font-size: 0.95rem;
+    text-align: center;
+    min-height: 1.2rem;
+}
+
+.form-feedback.error {
+    color: #fb7185;
 }
 
 @media (max-width: 768px) {
@@ -225,6 +269,10 @@ footer {
         padding: 20px 6%;
     }
 
+    .hero-content {
+        padding: 0 10px;
+    }
+
     .hero h1 {
         font-size: 2.4rem;
     }
@@ -235,6 +283,39 @@ footer {
 
     .section {
         padding: 80px 6%;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .step {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .step-number {
+        justify-self: start;
+        margin-bottom: 12px;
+    }
+
+    .formulario {
+        width: 100%;
+        padding: 0 10px;
+        gap: 14px;
+    }
+
+    .formulario input {
+        font-size: 1rem;
+    }
+
+    .formulario button {
+        width: 100%;
     }
 }
 </style>
@@ -347,11 +428,35 @@ footer {
         <input type="email" placeholder="Seu e-mail" required>
         <input type="number" placeholder="Meta de nota no ENEM" min="0" max="1000" required>
         <button class="btn" type="submit">Quero Começar</button>
+        <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
     </form>
 </section>
 
 <footer>
     <p>© 2026 AprovaIA. Preparação completa para o ENEM.</p>
 </footer>
+<script>
+const form = document.getElementById('cadastro');
+const feedback = document.getElementById('form-feedback');
+
+form.addEventListener('submit', function(event) {
+    event.preventDefault();
+
+    const nome = form.querySelector('input[type="text"]').value.trim();
+    const email = form.querySelector('input[type="email"]').value.trim();
+    const meta = form.querySelector('input[type="number"]').value.trim();
+
+    if (!nome || !email || !meta) {
+        feedback.textContent = 'Preencha todos os campos para continuar.';
+        feedback.classList.add('error');
+        return;
+    }
+
+    alert('Cadastro realizado com sucesso!');
+    feedback.textContent = '';
+    feedback.classList.remove('error');
+    form.reset();
+});
+</script>
 </body>
 </html>
