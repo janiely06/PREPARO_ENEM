@@ -1,117 +1,263 @@
-# PREPARO_ENEM
+# PREPARO_ENEM - AprovaIA
 
+AprovaIA é uma plataforma completa de preparação para o ENEM com landing page moderna, sistema de planos personalizados e interface intuitiva.
 
-AprovaIA é uma landing page inicial para ajudar estudantes a se preparar para o ENEM.
+## 🎯 O que é AprovaIA?
 
-Este repositório contém a estrutura básica da página de entrada, incluindo:
+Uma plataforma de IA que oferece:
+- Cronogramas inteligentes e personalizados
+- Simulados estratégicos com questões reais do ENEM
+- Correção automática de redações com feedback de IA
+- Relatórios detalhados de desempenho
+- Tutor IA disponível 24/7
+- Comunidade de estudantes
 
-- Header com logo e navegação
-- Botão principal "Começar Agora"
-- Seções iniciais de recursos, funcionamento e contato
+## 📁 Estrutura do Projeto
 
-## Arquivos
+```
+├── index.html                      # Landing page principal
+├── planos.html                     # Página de planos personalizados
+├── README.md                       # Este arquivo
+├── MELHORIAS_IMPLEMENTADAS.md     # Documentação das melhorias na tela inicial
+├── DOCUMENTACAO_PLANOS.md         # Documentação completa da página de planos
+│
+└── codigo/
+    ├── css/
+    │   ├── style.css              # Estilos principais (compartilhados)
+    │   └── planos.css             # Estilos específicos da página de planos
+    ├── js/
+    │   ├── app.js                 # Interatividade da landing page
+    │   └── planos.js              # Interatividade da página de planos
+    └── docs/                      # Documentação adicional
+```
 
-- `index.html` — estrutura inicial da landing page
-- `README.md` — documentação do projeto
+## 🎨 Páginas Disponíveis
 
-Abra `index.html` no seu navegador para visualizar a página.
+### 1. **index.html** - Landing Page Principal
+A tela inicial melhorada com:
+- ✨ Hero section com social proof e CTAs duplos
+- 🎯 Seção "Por Que Escolher AprovaIA?" com 6 destaques
+- 📚 Seção de Recursos expandida (6 recursos detalhados)
+- ⏱️ Timeline visual "Como Funciona" (4 passos)
+- 💬 Depoimentos de alunos
+- 📋 Seção de contato com formulário
 
-    <div class="card">
-        <h3>📚 Cronograma Inteligente</h3>
-        <p>Receba um plano de estudos personalizado.</p>
-    </div>
+**Acesso:** Abra `index.html` no navegador
 
-    <div class="card">
-        <h3>📝 Correção de Redação</h3>
-        <p>Feedback detalhado para melhorar sua nota.</p>
-    </div>
+---
 
-    <div class="card">
-        <h3>🎯 Simulados Estratégicos</h3>
-        <p>Questões inspiradas no ENEM.</p>
-    </div>
+### 2. **planos.html** - Página de Planos Personalizados
+Uma página interativa para escolher o plano ideal:
+- 🎛️ Filtros personalizáveis (tempo, meta, foco)
+- 💰 4 níveis de planos (Básico, Standard, Pro, Premium)
+- 📊 Tabela comparativa completa
+- ✨ Benefícios exclusivos por plano
+- ❓ FAQ com 6 perguntas frequentes
+- 🤖 Recomendação inteligente de plano
 
-    <div class="card">
-        <h3>📊 Relatórios</h3>
-        <p>Acompanhe seu desempenho em tempo real.</p>
-    </div>
+**Recursos:**
+- **Plano Básico:** Gratuito (50 questões, 1 simulado/mês)
+- **Plano Standard:** R$ 49,90/mês (500+ questões, 2 simulados/mês) ⭐ Recomendado
+- **Plano Pro:** R$ 99,90/mês (Ilimitado, 4 simulados/mês)
+- **Plano Premium:** R$ 199,90/mês (Tudo + Mentoria 1-a-1)
 
-    <div class="card">
-        <h3>🤖 Tutor IA</h3>
-        <p>Tire dúvidas sempre que precisar.</p>
-    </div>
+**Acesso:** [planos.html](planos.html) ou clique em "Planos" no menu
 
-</div>
+---
 
-</section><section id="funciona"><h2 class="section-title">Como Funciona</h2>
+## 🚀 Como Usar
 
-<div class="steps">
+### Visualizar Localmente
+1. Clone ou baixe este repositório
+2. Abra `index.html` ou `planos.html` no navegador
+3. Navegue usando os links do menu
 
-    <div class="step">
-        <h3>1</h3>
-        <p>Crie sua conta.</p>
-    </div>
+### Estrutura de Navegação
+```
+index.html
+├── Início (seção hero)
+├── Recursos (planos e funcionalidades)
+├── Como Funciona (4 passos)
+├── Contato (formulário)
+└── Menu → Planos (link para planos.html)
 
-    <div class="step">
-        <h3>2</h3>
-        <p>Defina sua meta de nota.</p>
-    </div>
+planos.html
+├── Hero (Planos Personalizados)
+├── Filtros (Customize seu plano)
+├── Planos (4 opções)
+├── Comparativa (Tabela)
+├── Benefícios
+├── FAQ
+└── CTA Final
+```
 
-    <div class="step">
-        <h3>3</h3>
-        <p>Receba um plano personalizado.</p>
-    </div>
+---
 
-    <div class="step">
-        <h3>4</h3>
-        <p>Acompanhe sua evolução.</p>
-    </div>
+## ✨ Principais Recursos
 
-</div>
+### Landing Page (index.html)
+- ✅ Design moderno com gradientes roxos
+- ✅ Animações suaves (float, hover effects)
+- ✅ Layout totalmente responsivo
+- ✅ Social proof com estatísticas
+- ✅ Múltiplas seções de valor
+- ✅ Formulário de contato funcional
 
-</section><section><h2 class="section-title">Depoimentos</h2>
+### Página de Planos (planos.html)
+- ✅ Filtros personalizáveis e dinâmicos
+- ✅ Recomendação inteligente de plano
+- ✅ Cards de plano com destaque visual
+- ✅ Tabela comparativa completa
+- ✅ FAQ interativo (accordion)
+- ✅ Responsivo em todos os dispositivos
 
-<div class="cards">
+---
 
-    <div class="card">
-        <p>"Saí de 620 para 820 pontos no ENEM."</p>
-    </div>
+## 🎨 Design System
 
-    <div class="card">
-        <p>"Minha redação passou de 700 para 960."</p>
-    </div>
+### Cores
+```
+--bg: #111827               (Fundo principal)
+--surface: #0f172a          (Surface)
+--text: #e5e7eb             (Texto)
+--primary: #7c3aed          (Roxo principal)
+--primary-strong: #a855f7   (Roxo claro)
+--border: rgba(255,255,255,0.08)
+```
 
-    <div class="card">
-        <p>"Os simulados fizeram toda a diferença."</p>
-    </div>
+### Tipografia
+- **Font:** Inter, system-ui
+- **Escalas:** Fluidas com `clamp()` para responsividade
+- **Pesos:** 500 (regular), 600 (semi-bold), 800 (extra-bold)
 
-</div>
+### Componentes
+- **Botões:** Gradient roxo, shadow, hover effect
+- **Cards:** Background gradiente, border roxo, hover elevation
+- **Tabelas:** Linhas alternadas com hover
+- **Forms:** Input com focus ring roxo
+- **FAQ:** Accordion expandível
 
-</section><section id="contato"><h2 class="section-title">Comece Agora</h2>
+---
 
-<form class="formulario" id="formulario">
+## 📱 Responsividade
 
-    <input type="text" placeholder="Seu nome" required>
+### Desktop (1024px+)
+- 4 colunas em grids
+- Tabela completa
+- Layout full
 
-    <input type="email" placeholder="Seu e-mail" required>
+### Tablet (768px - 1023px)
+- 2 colunas em grids
+- Filtros ajustados
+- Navegação adaptada
 
-    <input type="number" placeholder="Meta de nota no ENEM">
+### Mobile (≤ 767px)
+- 1 coluna
+- Stack vertical
+- Otimizado para toque
 
-    <button class="btn" type="submit">
-        Quero Começar
-    </button>
+---
 
-</form>
+## 🔧 Tecnologias Utilizadas
 
-</section><footer>
-    <p>© 2026 AprovaIA - Projeto acadêmico.</p>
-</footer><script>
-document.getElementById("formulario")
-.addEventListener("submit", function(event){
+- **HTML5:** Estrutura semântica
+- **CSS3:** Gradientes, animações, flexbox, grid
+- **JavaScript Vanilla:** Interatividade sem dependências
+- **Responsivo:** Mobile-first approach
+- **Acessibilidade:** ARIA labels, semantic HTML
 
-    event.preventDefault();
+---
 
-    alert("Cadastro realizado com sucesso!");
-});
-</script></body>
-</html>
+## 📚 Documentação Adicional
+
+- 📄 [MELHORIAS_IMPLEMENTADAS.md](MELHORIAS_IMPLEMENTADAS.md) - Detalhes das melhorias na tela inicial
+- 📄 [DOCUMENTACAO_PLANOS.md](DOCUMENTACAO_PLANOS.md) - Documentação completa da página de planos
+
+---
+
+## ✅ Checklist de Funcionalidades
+
+### Landing Page
+- ✓ Hero section aprimorada com badge
+- ✓ Social proof (15K+ alunos, +150 pontos, 4.9★)
+- ✓ Dual CTAs (Começar Grátis + Ver Demo)
+- ✓ 6 Destaques principais
+- ✓ 6 Recursos com detalhes
+- ✓ Timeline visual de 4 passos
+- ✓ Depoimentos de alunos
+- ✓ Formulário de contato
+- ✓ Footer com informações
+
+### Página de Planos
+- ✓ Hero específico para planos
+- ✓ Filtros de customização (4 tipos)
+- ✓ 4 Planos com características
+- ✓ Tabela comparativa 5x9
+- ✓ 3 Cards de benefícios
+- ✓ FAQ com 6 itens
+- ✓ Recomendação inteligente
+- ✓ CTA final
+- ✓ Totalmente responsivo
+
+---
+
+## 🚀 Próximas Etapas Recomendadas
+
+1. **Backend & Autenticação**
+   - Sistema de login/registro
+   - Banco de dados de usuários
+   - Integração com Payment Gateway
+
+2. **Dashboard do Aluno**
+   - Página pessoal do usuário
+   - Progresso dos estudos
+   - Histórico de simulados
+   - Análise de redações
+
+3. **Funcionalidades Avançadas**
+   - Tutor IA interativo (chatbot)
+   - Gerador de cronogramas
+   - Banco de questões com filtros
+   - Sistema de simulados
+
+4. **Marketing & Analytics**
+   - Google Analytics
+   - Pixel do Facebook
+   - Email marketing
+   - Testes A/B
+
+5. **Mobile & PWA**
+   - Aplicativo web progressivo
+   - Modo offline
+   - Push notifications
+
+---
+
+## 👥 Contribuindo
+
+Sinta-se livre para:
+- Reportar bugs
+- Sugerir melhorias
+- Criar novas páginas
+- Otimizar performance
+
+---
+
+## 📄 Licença
+
+Projeto em desenvolvimento - 2026
+
+---
+
+## 📞 Contato
+
+Para dúvidas ou sugestões sobre a plataforma AprovaIA:
+- 📧 Email: contato@aprovaia.com
+- 🔗 Website: www.aprovaia.com
+- 💬 Comunidade: Discord do AprovaIA
+
+---
+
+**Última atualização:** 12 de Agosto de 2026  
+**Versão:** 2.0  
+**Status:** ✅ Landing Page + Página de Planos Implementadas

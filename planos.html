@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111827">
+    <title>Planos Personalizados - AprovaIA</title>
+    <link rel="stylesheet" href="codigo/css/style.css">
+    <link rel="stylesheet" href="codigo/css/planos.css">
+</head>
+<body>
+<header>
+    <div class="logo">AprovaIA</div>
+    <nav>
+        <ul>
+            <li><a href="index.html#inicio">Início</a></li>
+            <li><a href="index.html#recursos">Recursos</a></li>
+            <li><a href="planos.html">Planos</a></li>
+            <li><a href="index.html#contato">Contato</a></li>
+        </ul>
+    </nav>
+    <button class="btn">Começar Agora</button>
+</header>
+
+<main>
+    <!-- Hero Section -->
+    <section class="hero-planos" id="planos-hero">
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">💡 Escolha Inteligente</div>
+            <h1>Planos Personalizados para Sua Meta</h1>
+            <p>Cada aluno tem uma jornada única. Escolha ou crie um plano que se adapta perfeitamente ao seu objetivo, disponibilidade e estilo de aprendizado.</p>
+        </div>
+    </section>
+
+    <!-- Filtros e Customização -->
+    <section class="section filtros-planos" id="filtros">
+        <h2 class="section-title">Customize Seu Plano</h2>
+        <p class="section-subtitle">Selecione as opções que mais se adequam a você</p>
+        
+        <div class="filtros-container">
+            <div class="filtro-group">
+                <label>⏱️ Tempo de Estudo por Dia</label>
+                <div class="filtro-buttons">
+                    <button class="filtro-btn active" data-tempo="1">1-2h</button>
+                    <button class="filtro-btn" data-tempo="2">2-3h</button>
+                    <button class="filtro-btn" data-tempo="3">3-4h</button>
+                    <button class="filtro-btn" data-tempo="4">4h+</button>
+                </div>
+            </div>
+
+            <div class="filtro-group">
+                <label>🎯 Meta de Nota no ENEM</label>
+                <div class="filtro-buttons">
+                    <button class="filtro-btn active" data-meta="600">600-650</button>
+                    <button class="filtro-btn" data-meta="700">700-750</button>
+                    <button class="filtro-btn" data-meta="800">800-850</button>
+                    <button class="filtro-btn" data-meta="900">900+</button>
+                </div>
+            </div>
+
+            <div class="filtro-group">
+                <label>📚 Tempo até o ENEM</label>
+                <div class="filtro-buttons">
+                    <button class="filtro-btn" data-tempo-prep="3">3 meses</button>
+                    <button class="filtro-btn active" data-tempo-prep="6">6 meses</button>
+                    <button class="filtro-btn" data-tempo-prep="12">12 meses</button>
+                    <button class="filtro-btn" data-tempo-prep="18">18+ meses</button>
+                </div>
+            </div>
+
+            <div class="filtro-group">
+                <label>🔧 Foco Principal</label>
+                <div class="filtro-buttons">
+                    <button class="filtro-btn active" data-foco="equilibrio">Equilibrado</button>
+                    <button class="filtro-btn" data-foco="redacao">Redação</button>
+                    <button class="filtro-btn" data-foco="exatas">Exatas</button>
+                    <button class="filtro-btn" data-foco="humanas">Humanas</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planos Pré-definidos -->
+    <section class="section planos-container" id="planos-content">
+        <h2 class="section-title">Planos Recomendados Para Você</h2>
+        
+        <div class="planos-grid">
+            <!-- Plano Básico -->
+            <div class="plano-card plano-basico">
+                <div class="plano-header">
+                    <div class="plano-badge">Iniciante</div>
+                    <h3>Plano Básico</h3>
+                    <p class="plano-descricao">Perfeito para quem está começando do zero</p>
+                </div>
+                
+                <div class="plano-preco">
+                    <span class="preco-valor">Gratuito</span>
+                    <span class="preco-period">para sempre</span>
+                </div>
+
+                <div class="plano-highlight">Ideal para: 600-650 pontos</div>
+
+                <ul class="plano-features">
+                    <li>✓ Cronograma básico</li>
+                    <li>✓ Acesso a 50 questões</li>
+                    <li>✓ Relatórios simples</li>
+                    <li>✓ 1 simulado por mês</li>
+                    <li>✗ Sem correção de redação</li>
+                    <li>✗ Sem tutor IA</li>
+                </ul>
+
+                <button class="btn btn-plano-basico">Começar Grátis</button>
+            </div>
+
+            <!-- Plano Standard -->
+            <div class="plano-card plano-standard plano-popular">
+                <div class="plano-popular-badge">Mais Popular</div>
+                
+                <div class="plano-header">
+                    <div class="plano-badge">Recomendado</div>
+                    <h3>Plano Standard</h3>
+                    <p class="plano-descricao">Para quem quer resultados comprovados</p>
+                </div>
+                
+                <div class="plano-preco">
+                    <span class="preco-valor">R$ 49,90</span>
+                    <span class="preco-period">/mês</span>
+                </div>
+
+                <div class="plano-highlight">Ideal para: 700-800 pontos</div>
+
+                <ul class="plano-features">
+                    <li>✓ Cronograma inteligente</li>
+                    <li>✓ Acesso a 500+ questões</li>
+                    <li>✓ Relatórios detalhados</li>
+                    <li>✓ 2 simulados completos/mês</li>
+                    <li>✓ Correção de 5 redações/mês</li>
+                    <li>✓ Chat com tutor IA</li>
+                </ul>
+
+                <button class="btn btn-plano-standard">Começar Agora</button>
+                
+                <p class="plano-economia">7 dias grátis · Cancele quando quiser</p>
+            </div>
+
+            <!-- Plano Pro -->
+            <div class="plano-card plano-pro">
+                <div class="plano-header">
+                    <div class="plano-badge">Avançado</div>
+                    <h3>Plano Pro</h3>
+                    <p class="plano-descricao">Para alcançar notas extraordinárias</p>
+                </div>
+                
+                <div class="plano-preco">
+                    <span class="preco-valor">R$ 99,90</span>
+                    <span class="preco-period">/mês</span>
+                </div>
+
+                <div class="plano-highlight">Ideal para: 800-950 pontos</div>
+
+                <ul class="plano-features">
+                    <li>✓ Cronograma ultra-personalizado</li>
+                    <li>✓ Acesso ILIMITADO a questões</li>
+                    <li>✓ Análise preditiva de desempenho</li>
+                    <li>✓ 4 simulados completos/mês</li>
+                    <li>✓ Redações ilimitadas com IA</li>
+                    <li>✓ Tutor IA prioritário 24/7</li>
+                    <li>✓ Aulas temáticas em vídeo</li>
+                </ul>
+
+                <button class="btn btn-plano-pro">Começar Agora</button>
+                
+                <p class="plano-economia">7 dias grátis · Cancele quando quiser</p>
+            </div>
+
+            <!-- Plano Premium -->
+            <div class="plano-card plano-premium">
+                <div class="plano-header">
+                    <div class="plano-badge">Elite</div>
+                    <h3>Plano Premium</h3>
+                    <p class="plano-descricao">Máxima aprovação no ENEM</p>
+                </div>
+                
+                <div class="plano-preco">
+                    <span class="preco-valor">R$ 199,90</span>
+                    <span class="preco-period">/mês</span>
+                </div>
+
+                <div class="plano-highlight">Ideal para: 950-1000 pontos</div>
+
+                <ul class="plano-features">
+                    <li>✓ Tudo do Plano Pro +</li>
+                    <li>✓ Mentoria 1-a-1 com especialista</li>
+                    <li>✓ Plano feito por psicólogo educacional</li>
+                    <li>✓ Acompanhamento psicológico</li>
+                    <li>✓ Acesso a revisões de especialistas</li>
+                    <li>✓ Simulados customizados</li>
+                    <li>✓ Suporte premium via WhatsApp</li>
+                </ul>
+
+                <button class="btn btn-plano-premium">Começar Agora</button>
+                
+                <p class="plano-economia">Consulta inicial grátis</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparativa de Recursos -->
+    <section class="section comparativa" id="comparativa">
+        <h2 class="section-title">Comparativa Completa de Recursos</h2>
+        
+        <div class="comparativa-table-container">
+            <table class="comparativa-table">
+                <thead>
+                    <tr>
+                        <th>Recursos</th>
+                        <th>Básico</th>
+                        <th>Standard</th>
+                        <th>Pro</th>
+                        <th>Premium</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="feature-name">Cronograma de Estudos</td>
+                        <td>Básico</td>
+                        <td class="highlight">Inteligente</td>
+                        <td class="highlight">Ultra-personalizado</td>
+                        <td class="highlight">Psicológico</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Banco de Questões</td>
+                        <td>50</td>
+                        <td class="highlight">500+</td>
+                        <td class="highlight">Ilimitado</td>
+                        <td class="highlight">Ilimitado</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Simulados por Mês</td>
+                        <td>1</td>
+                        <td class="highlight">2</td>
+                        <td class="highlight">4</td>
+                        <td class="highlight">4+</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Correção de Redação</td>
+                        <td>-</td>
+                        <td class="highlight">5/mês</td>
+                        <td class="highlight">Ilimitado</td>
+                        <td class="highlight">Ilimitado</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Tutor IA</td>
+                        <td>-</td>
+                        <td class="highlight">Chat</td>
+                        <td class="highlight">Prioritário</td>
+                        <td class="highlight">Prioritário</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Relatórios</td>
+                        <td>Simples</td>
+                        <td class="highlight">Detalhado</td>
+                        <td class="highlight">Análise preditiva</td>
+                        <td class="highlight">Análise preditiva</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Aulas em Vídeo</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td class="highlight">✓</td>
+                        <td class="highlight">✓</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Mentoria 1-a-1</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td class="highlight">✓</td>
+                    </tr>
+                    <tr>
+                        <td class="feature-name">Suporte Premium</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td class="highlight">WhatsApp</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Benefícios por Plano -->
+    <section class="section beneficios-plano" id="beneficios">
+        <h2 class="section-title">Benefícios Exclusivos</h2>
+        <p class="section-subtitle">O que você ganha em cada plano</p>
+        
+        <div class="beneficios-grid">
+            <div class="beneficio-card">
+                <div class="beneficio-icon">🎯</div>
+                <h3>Plano Standard</h3>
+                <ul>
+                    <li>Acesso completo ao banco de questões</li>
+                    <li>Simulados sem pressão de tempo</li>
+                    <li>Feedback automático instantâneo</li>
+                    <li>Comunidade de estudantes</li>
+                    <li>Estatísticas de aprendizado</li>
+                </ul>
+            </div>
+
+            <div class="beneficio-card">
+                <div class="beneficio-icon">⚡</div>
+                <h3>Plano Pro</h3>
+                <ul>
+                    <li>Tudo do Standard +</li>
+                    <li>Análise profunda de erros</li>
+                    <li>Redação com feedback detalhado</li>
+                    <li>Aulas temáticas em vídeo</li>
+                    <li>Técnicas de resolução rápida</li>
+                </ul>
+            </div>
+
+            <div class="beneficio-card">
+                <div class="beneficio-icon">👑</div>
+                <h3>Plano Premium</h3>
+                <ul>
+                    <li>Tudo do Pro +</li>
+                    <li>Acompanhamento psicológico</li>
+                    <li>Mentoria personalizada semanal</li>
+                    <li>Plano ajustado conforme evolução</li>
+                    <li>Suporte prioritário exclusivo</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ de Planos -->
+    <section class="section faq-planos" id="faq">
+        <h2 class="section-title">Perguntas Frequentes Sobre Planos</h2>
+        
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-toggle">
+                    <span>Posso mudar de plano depois?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Sim! Você pode fazer upgrade ou downgrade de plano a qualquer momento. Se fizer upgrade, a diferença será cobrada pro-rata. Se fizer downgrade, você receberá crédito na próxima fatura.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-toggle">
+                    <span>Como cancelar minha assinatura?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Você pode cancelar sua assinatura a qualquer momento nas configurações da sua conta. O acesso continuará até o final do período pago. Sem taxas ocultas ou compromissos de longo prazo.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-toggle">
+                    <span>Há desconto para compra anual?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Sim! Comprando um ano de assinatura, você economiza 20% em todos os planos pagos. Entre em contato para saber mais sobre opções corporativas e descontos educacionais.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-toggle">
+                    <span>Todos os planos têm teste grátis?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Os planos Standard e Pro têm 7 dias grátis. O Plano Premium oferece uma consulta inicial gratuita com um especialista para definir o melhor caminho para você.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-toggle">
+                    <span>O tutor IA funciona bem mesmo?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Nosso tutor IA é treinado especificamente para ENEM e alcança 96% de taxa de satisfação. Ele explica conceitos, resolve dúvidas e oferece diferentes abordagens para cada questão.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-toggle">
+                    <span>E se eu quiser começar do Básico?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Perfeito! O Plano Básico é totalmente gratuito e inclui recursos essenciais. Muitos alunos começam aqui e fazem upgrade conforme vão estudando e percebem a necessidade de mais recursos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="section cta-final" id="cta-planos">
+        <div class="cta-content">
+            <h2>Pronto para Transformar Sua Preparação?</h2>
+            <p>Escolha o plano que faz sentido para você e comece sua jornada rumo à aprovação no ENEM.</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary">Ver Todos os Planos</button>
+                <button class="btn btn-secondary">Falar com Especialista</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 AprovaIA. Preparação completa para o ENEM.</p>
+    </footer>
+</main>
+
+<script src="codigo/js/planos.js"></script>
+</body>
+</html>

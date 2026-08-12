@@ -3,365 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111827">
 <title>AprovaIA - Sua preparação para o ENEM</title>
-<style>
-:root {
-    color-scheme: dark;
-    --bg: #111827;
-    --surface: #0f172a;
-    --surface-strong: #111827;
-    --surface-muted: #1f2937;
-    --text: #e5e7eb;
-    --muted: #9ca3af;
-    --primary: #7c3aed;
-    --primary-strong: #a855f7;
-    --border: rgba(255, 255, 255, 0.08);
-}
-
-/* Base */
-html {
-    scroll-behavior: smooth;
-    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    min-height: 100vh;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.75;
-}
-
-img,
-button,
-input,
-textarea,
-select {
-    font: inherit;
-}
-
-button,
-a {
-    transition: all 0.25s ease;
-}
-
-/* Header */
-header {
-    position: fixed;
-    inset: 0 auto auto 0;
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 8%;
-    background: rgba(15, 23, 42, 0.96);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    z-index: 1000;
-}
-
-body {
-    padding-top: 88px;
-}
-
-.logo {
-    font-size: 1.8rem;
-    font-weight: 800;
-    color: var(--primary-strong);
-}
-
-nav ul {
-    display: flex;
-    list-style: none;
-    gap: 28px;
-}
-
-nav a {
-    color: var(--text);
-    text-decoration: none;
-    font-weight: 500;
-}
-
-nav a:hover,
-nav a:focus-visible {
-    color: var(--primary);
-}
-
-.btn {
-    background: linear-gradient(135deg, var(--primary), #6d28d9);
-    color: #fff;
-    border: none;
-    padding: 12px 26px;
-    border-radius: 999px;
-    cursor: pointer;
-    box-shadow: 0 16px 40px rgba(124, 58, 237, 0.18);
-}
-
-.btn:hover,
-.btn:focus-visible {
-    transform: translateY(-1px);
-}
-
-/* Hero */
-.hero {
-    min-height: calc(100vh - 88px);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 20px 8%;
-}
-
-.hero-content {
-    max-width: 720px;
-    margin: 0 auto;
-}
-
-.hero h1 {
-    font-size: clamp(2.5rem, 4vw, 3.8rem);
-    margin-bottom: 24px;
-    line-height: 1.08;
-}
-
-.hero p {
-    font-size: 1.15rem;
-    color: #d1d5db;
-    margin-bottom: 32px;
-    max-width: 700px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-/* Sections */
-.section {
-    padding: 100px 8%;
-    scroll-margin-top: 120px;
-}
-
-.section-title {
-    text-align: center;
-    margin-bottom: 50px;
-    font-size: clamp(2rem, 3vw, 2.4rem);
-    color: var(--primary);
-}
-
-/* Cards */
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 24px;
-    align-items: stretch;
-}
-
-.card,
-.step {
-    background: var(--surface-muted);
-    padding: 28px;
-    border-radius: 24px;
-    border: 1px solid var(--border);
-    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-}
-
-.card:hover,
-.step:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.28);
-    border-color: rgba(124, 58, 237, 0.25);
-}
-
-.step {
-    display: grid;
-    grid-template-columns: 64px 1fr;
-    gap: 20px;
-    align-items: start;
-    text-align: left;
-}
-
-.step-number {
-    width: 64px;
-    height: 64px;
-    display: grid;
-    place-items: center;
-    border-radius: 999px;
-    background: linear-gradient(180deg, #8b5cf6 0%, #7c3aed 100%);
-    color: #fff;
-    font-weight: 800;
-    font-size: 1.2rem;
-    box-shadow: 0 16px 30px rgba(124, 58, 237, 0.18);
-}
-
-.card h3,
-.step h3 {
-    margin-bottom: 14px;
-}
-
-.card p,
-.step p,
-footer p,
-    section p,
-    .section-copy {
-    max-width: 540px;
-    margin: 32px auto 0;
-}
-
-.formulario input {
-    background: #0f172a;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    color: #e5e7eb;
-    padding: 16px 18px;
-    border-radius: 14px;
-    transition: border-color 0.25s ease, box-shadow 0.25s ease;
-}
-
-.formulario input::placeholder {
-    color: #6b7280;
-}
-
-.formulario input:focus {
-    outline: none;
-    border-color: var(--primary);
-    box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.12);
-}
-
-.formulario button {
-    width: 100%;
-    padding: 16px 0;
-}
-
-/* Footer */
-footer {
-    background: var(--surface);
-    text-align: center;
-    color: #9ca3af;
-    padding: 40px 8%;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    justify-content: center;
-    align-items: center;
-}
-
-.form-feedback {
-    margin-top: 12px;
-    color: #a7f3d0;
-    font-size: 0.95rem;
-    text-align: center;
-    min-height: 1.2rem;
-}
-
-.form-feedback.error {
-    color: #fb7185;
-}
-
-@media (max-width: 768px) {
-    header {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 16px;
-        padding: 18px 6%;
-    }
-
-    nav {
-        width: 100%;
-    }
-
-    nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 18px;
-        margin: 0;
-        padding: 0;
-    }
-
-    nav li {
-        width: 100%;
-        display: flex;
-        justify-content: center;
-    }
-
-    nav a {
-        display: inline-block;
-        padding: 10px 0;
-    }
-
-    .hero {
-        padding: 20px 6%;
-    }
-
-    .hero-content {
-        padding: 0 10px;
-    }
-
-    .hero h1 {
-        font-size: 2.4rem;
-    }
-
-    .hero p {
-        font-size: 1rem;
-    }
-
-    .section {
-        padding: 80px 6%;
-    }
-
-    .section-title {
-        font-size: 2rem;
-    }
-
-    .cards {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .step {
-        grid-template-columns: 1fr;
-        gap: 16px;
-    }
-
-    .step-number {
-        justify-self: start;
-        margin-bottom: 12px;
-    }
-
-    .formulario {
-        width: 100%;
-        padding: 0 10px;
-        gap: 14px;
-    }
-
-    .formulario input {
-        font-size: 1rem;
-    }
-
-    .formulario button {
-        width: 100%;
-    }
-}
-
-@media (max-width: 480px) {
-    .hero h1 {
-        font-size: 2rem;
-    }
-
-    .section {
-        padding: 60px 5%;
-    }
-
-    .section-title {
-        font-size: 1.75rem;
-    }
-
-    .formulario {
-        gap: 12px;
-    }
-}
-
-</style>
+<link rel="stylesheet" href="codigo/css/style.css">
 </head>
 <body>
 <header>
@@ -370,7 +14,7 @@ footer {
         <ul>
             <li><a href="#inicio">Início</a></li>
             <li><a href="#recursos">Recursos</a></li>
-            <li><a href="#funciona">Como Funciona</a></li>
+            <li><a href="planos.html">Planos</a></li>
             <li><a href="#contato">Contato</a></li>
         </ul>
     </nav>
@@ -379,68 +23,186 @@ footer {
 
 <main>
 <section class="hero" id="inicio">
+    <div class="hero-background">
+        <div class="hero-gradient"></div>
+    </div>
     <div class="hero-content">
-        <h1>Estude com foco e confiança para o ENEM</h1>
-        <p>Plano de estudos inteligente, simulados estratégicos e correções de redação para você avançar com precisão.</p>
-        <button class="btn">Começar Agora</button>
-    </div>
-</section>
-
-<section class="section" id="recursos">
-    <h2 class="section-title">Recursos</h2>
-    <div class="cards">
-        <div class="card">
-            <h3>📚 Cronograma Inteligente</h3>
-            <p>Receba um plano de estudos personalizado que se adapta ao seu ritmo.</p>
+        <div class="hero-badge">🚀 Prepare-se com IA</div>
+        <h1>Sua aprovação no ENEM começa aqui</h1>
+        <p>Plano de estudos inteligente adaptado ao seu ritmo, simulados estratégicos e correções de redação com feedback de IA para você conquistar a nota que merece.</p>
+        <div class="hero-ctas">
+            <button class="btn btn-primary">Começar Gratuitamente</button>
+            <button class="btn btn-secondary">Ver Demo</button>
         </div>
-        <div class="card">
-            <h3>📝 Correção de Redação</h3>
-            <p>Feedback detalhado para você escrever com mais clareza e nota.</p>
-        </div>
-        <div class="card">
-            <h3>🎯 Simulados Estratégicos</h3>
-            <p>Questões alinhadas ao ENEM para treinar o estilo do exame.</p>
-        </div>
-        <div class="card">
-            <h3>📊 Relatórios</h3>
-            <p>Acompanhe seu desempenho e identifique os temas mais fracos.</p>
-        </div>
-        <div class="card">
-            <h3>🤖 Tutor IA</h3>
-            <p>Tire dúvidas e receba orientações rápidas em qualquer momento.</p>
+        <div class="hero-social-proof">
+            <div class="proof-item">
+                <span class="proof-number">15K+</span>
+                <span class="proof-text">Alunos aprovados</span>
+            </div>
+            <div class="proof-item">
+                <span class="proof-number">+150</span>
+                <span class="proof-text">Pontos de melhoria</span>
+            </div>
+            <div class="proof-item">
+                <span class="proof-number">4.9★</span>
+                <span class="proof-text">Avaliação</span>
+            </div>
         </div>
     </div>
 </section>
 
-<section class="section" id="funciona">
-    <h2 class="section-title">Como Funciona</h2>
-    <div class="cards">
-        <div class="step">
-            <span class="step-number">1</span>
-            <div>
-                <h3>Criar conta</h3>
-                <p>Cadastre-se e acesse todos os recursos do AprovaIA.</p>
+<section class="section highlights" id="destaques">
+    <h2 class="section-title">Por que escolher AprovaIA?</h2>
+    <div class="highlights-grid">
+        <div class="highlight-card">
+            <div class="highlight-icon">🎯</div>
+            <h3>Plano Personalizado</h3>
+            <p>Cronograma inteligente que se adapta ao seu nível e objetivo de nota, otimizando cada hora de estudo.</p>
+        </div>
+        <div class="highlight-card">
+            <div class="highlight-icon">📊</div>
+            <h3>Análise em Tempo Real</h3>
+            <p>Relatórios detalhados com gráficos e insights sobre seu desempenho em cada disciplina.</p>
+        </div>
+        <div class="highlight-card">
+            <div class="highlight-icon">🤖</div>
+            <h3>Correção com IA</h3>
+            <p>Feedback instantâneo e detalhado nas redações com orientações específicas para melhorar sua nota.</p>
+        </div>
+        <div class="highlight-card">
+            <div class="highlight-icon">📱</div>
+            <h3>Acesso em Qualquer Lugar</h3>
+            <p>Estude pelo computador, tablet ou smartphone com sincronização automática do seu progresso.</p>
+        </div>
+        <div class="highlight-card">
+            <div class="highlight-icon">🏆</div>
+            <h3>Questões Reais do ENEM</h3>
+            <p>Simulados com questões autênticas e formato igual ao do exame para preparação realista.</p>
+        </div>
+        <div class="highlight-card">
+            <div class="highlight-icon">💬</div>
+            <h3>Tutor IA 24/7</h3>
+            <p>Tire suas dúvidas instantaneamente com um tutor inteligente disponível a qualquer hora.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section recursos" id="recursos">
+    <h2 class="section-title">Tudo que você precisa para passar</h2>
+    <p class="section-subtitle">Ferramentas completas e integradas para uma preparação eficiente</p>
+    <div class="recursos-grid">
+        <div class="recurso-item">
+            <div class="recurso-numero">01</div>
+            <div class="recurso-content">
+                <h3>📚 Cronograma Inteligente</h3>
+                <p>Receba um plano de estudos personalizado que se adapta ao seu ritmo, sua disponibilidade e seu estilo de aprendizado.</p>
+                <ul class="recurso-features">
+                    <li>Ajuste automático de dificuldade</li>
+                    <li>Otimização de tempo de estudo</li>
+                    <li>Priorização de temas fracos</li>
+                </ul>
             </div>
         </div>
-        <div class="step">
-            <span class="step-number">2</span>
-            <div>
-                <h3>Definir meta de nota</h3>
-                <p>Informe sua pontuação alvo para um plano alinhado ao seu objetivo.</p>
+        <div class="recurso-item">
+            <div class="recurso-numero">02</div>
+            <div class="recurso-content">
+                <h3>📝 Correção de Redação com IA</h3>
+                <p>Feedback detalhado e em tempo real para você escrever com mais clareza, coesão e conseguir a nota máxima.</p>
+                <ul class="recurso-features">
+                    <li>Análise de estrutura textual</li>
+                    <li>Orientações sobre argumentação</li>
+                    <li>Histórico de evolução</li>
+                </ul>
             </div>
         </div>
-        <div class="step">
-            <span class="step-number">3</span>
-            <div>
+        <div class="recurso-item">
+            <div class="recurso-numero">03</div>
+            <div class="recurso-content">
+                <h3>🎯 Simulados Estratégicos</h3>
+                <p>Questões alinhadas ao ENEM para treinar o estilo do exame com cronômetro e modo de prova completa.</p>
+                <ul class="recurso-features">
+                    <li>Simulados completos e temáticos</li>
+                    <li>Cronômetro com cronograma real</li>
+                    <li>Questões de edições anteriores</li>
+                </ul>
+            </div>
+        </div>
+        <div class="recurso-item">
+            <div class="recurso-numero">04</div>
+            <div class="recurso-content">
+                <h3>📊 Relatórios Detalhados</h3>
+            <p>Acompanhe seu desempenho com gráficos intuitivos e identifique exatamente os temas que precisam de mais atenção.</p>
+                <ul class="recurso-features">
+                    <li>Dashboard personalizado</li>
+                    <li>Análise por disciplina e tema</li>
+                    <li>Projeção de nota final</li>
+                </ul>
+            </div>
+        </div>
+        <div class="recurso-item">
+            <div class="recurso-numero">05</div>
+            <div class="recurso-content">
+                <h3>🤖 Tutor IA 24/7</h3>
+                <p>Tire dúvidas e receba orientações rápidas em qualquer momento, com explicações personalizadas.</p>
+                <ul class="recurso-features">
+                    <li>Respostas instantâneas</li>
+                    <li>Explicações passo a passo</li>
+                    <li>Histórico de conversas</li>
+                </ul>
+            </div>
+        </div>
+        <div class="recurso-item">
+            <div class="recurso-numero">06</div>
+            <div class="recurso-content">
+                <h3>🏆 Comunidade</h3>
+                <p>Conecte-se com outros alunos, compartilhe estratégias e motivação para conquistar sua meta juntos.</p>
+                <ul class="recurso-features">
+                    <li>Grupos de estudo</li>
+                    <li>Fórum de dúvidas</li>
+                    <li>Desafios e ranking</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section como-funciona" id="funciona">
+    <h2 class="section-title">Comece em 4 passos simples</h2>
+    <p class="section-subtitle">Você estará estudando com eficiência em menos de 5 minutos</p>
+    <div class="steps-timeline">
+        <div class="step-timeline-item">
+            <div class="step-timeline-number">1</div>
+            <div class="step-timeline-content">
+                <h3>Criar sua conta</h3>
+                <p>Cadastre-se rapidamente com e-mail ou redes sociais e acesse todos os recursos do AprovaIA.</p>
+                <div class="step-timeline-time">2 min</div>
+            </div>
+        </div>
+        <div class="step-timeline-connector"></div>
+        <div class="step-timeline-item">
+            <div class="step-timeline-number">2</div>
+            <div class="step-timeline-content">
+                <h3>Definir sua meta</h3>
+                <p>Responda um breve questionário sobre sua meta de nota, disponibilidade e nível atual.</p>
+                <div class="step-timeline-time">3 min</div>
+            </div>
+        </div>
+        <div class="step-timeline-connector"></div>
+        <div class="step-timeline-item">
+            <div class="step-timeline-number">3</div>
+            <div class="step-timeline-content">
                 <h3>Receber plano personalizado</h3>
-                <p>Tenha um cronograma feito sob medida para sua preparação.</p>
+                <p>Tenha um cronograma completo e inteligente gerado especialmente para você.</p>
+                <div class="step-timeline-time">1 min</div>
             </div>
         </div>
-        <div class="step">
-            <span class="step-number">4</span>
-            <div>
-                <h3>Acompanhar evolução</h3>
-                <p>Monitore seu desempenho e ajuste seus estudos continuamente.</p>
+        <div class="step-timeline-connector"></div>
+        <div class="step-timeline-item">
+            <div class="step-timeline-number">4</div>
+            <div class="step-timeline-content">
+                <h3>Começar a estudar</h3>
+                <p>Comece imediatamente com suas aulas, questões e simulados recomendados.</p>
+                <div class="step-timeline-time">Agora!</div>
             </div>
         </div>
     </div>
@@ -480,28 +242,6 @@ footer {
     <p>© 2026 AprovaIA. Preparação completa para o ENEM.</p>
 </footer>
 </main>
-<script>
-const form = document.getElementById('cadastro');
-const feedback = document.getElementById('form-feedback');
-
-form.addEventListener('submit', function(event) {
-    event.preventDefault();
-
-    const nome = form.querySelector('input[type="text"]').value.trim();
-    const email = form.querySelector('input[type="email"]').value.trim();
-    const meta = form.querySelector('input[type="number"]').value.trim();
-
-    if (!nome || !email || !meta) {
-        feedback.textContent = 'Preencha todos os campos para continuar.';
-        feedback.classList.add('error');
-        return;
-    }
-
-    alert('Cadastro realizado com sucesso!');
-    feedback.textContent = '';
-    feedback.classList.remove('error');
-    form.reset();
-});
-</script>
+<script src="codigo/js/app.js"></script>
 </body>
 </html>
