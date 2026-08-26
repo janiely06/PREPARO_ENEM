@@ -8,9 +8,15 @@
 <link rel="stylesheet" href="codigo/css/style.css">
 </head>
 <body>
-<header>
-    <div class="logo">AprovaIA</div>
-    <nav>
+<header class="site-header">
+    <a class="logo" href="#inicio" aria-label="AprovaIA, voltar ao início">AprovaIA</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Abrir menu</span>
+    </button>
+    <nav id="site-navigation" aria-label="Navegação principal">
         <ul>
             <li><a href="#inicio">Início</a></li>
             <li><a href="#recursos">Recursos</a></li>
@@ -18,7 +24,7 @@
             <li><a href="#contato">Contato</a></li>
         </ul>
     </nav>
-    <button class="btn">Começar Agora</button>
+    <a class="btn header-cta" href="#contato">Começar Agora</a>
 </header>
 
 <main>
